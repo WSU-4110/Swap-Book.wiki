@@ -2,7 +2,7 @@
 
 Sprint 1 is upon us!
 
-**Goal:** Focus on basic website framework and functionality allowing the user to perform the most essential functions: register, browse, search, and contact support. 
+**Goal:** Focus on basic website wireframes and site functionality allowing the user to perform the most essential functions: register, browse, search, and contact support. 
 
 ---
 
