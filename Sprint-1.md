@@ -16,7 +16,7 @@ The team agreed on weekly scrum meetings to share progress, identify problems, a
 - [ ] Create Skeleton index, search, registration, support HTML files
 - [ ] Design logo design
 
-## [Verify User ID] (https://github.com/WSU-4110/Swap-Book/issues/16)
+### [Verify User ID] (https://github.com/WSU-4110/Swap-Book/issues/16)
 - [ ] Create registration form
 - [ ] Create form submission button
 - [ ] Implement verification for “wayne.edu” email
@@ -24,17 +24,17 @@ The team agreed on weekly scrum meetings to share progress, identify problems, a
 - [ ] Research and identify storage for login credentials
 - [ ] Define password requirements
 
-## [User Menu] (https://github.com/WSU-4110/Swap-Book/issues/10)
+### [User Menu] (https://github.com/WSU-4110/Swap-Book/issues/10)
 - [ ] Identify menu content
 - [ ] Design menu layout
 
-## [Search Box] (https://github.com/WSU-4110/Swap-Book/issues/12)
+### [Search Box] (https://github.com/WSU-4110/Swap-Book/issues/12)
 - [ ] Design search box
 - [ ] Identify text placeholder
 - [ ] Research and identify storage for textbook database
 - [ ] Create search submission button
 
-## [Contact Support] (https://github.com/WSU-4110/Swap-Book/issues/15)
+### [Contact Support] (https://github.com/WSU-4110/Swap-Book/issues/15)
 - [ ] Create contact form
 - [ ] Define and create drop-down support menu
 - [ ] Create form submission button
