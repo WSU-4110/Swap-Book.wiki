@@ -13,28 +13,28 @@ The team agreed on weekly scrum meetings to share progress, identify problems, a
 
 ## Issues
 ### Website Functionality (new as of 09.21.19)
-- [ ] Create site skeleton - index, search, registration, support HTML files
-- [ ] Design logo
+- [x] Create site skeleton - index, search, registration, support HTML files
+- [x] Design logo
 
 ### [Verify User ID] (https://github.com/WSU-4110/Swap-Book/issues/16)
-- [ ] Create registration form
+- [x] Create registration form
 - [ ] Create form submission button
-- [ ] Implement “wayne.edu” email validation
-- [ ] Define and implement exception for non-"wayne.edu” email
-- [ ] Research and identify storage for login credentials
-- [ ] Define password requirements
+- [x] Implement “wayne.edu” email validation
+- [x] Define and implement exception for non-"wayne.edu” email
+- [x] Research and identify storage for login credentials
+- [x] Define password requirements
 
 ### [User Menu] (https://github.com/WSU-4110/Swap-Book/issues/10)
-- [ ] Identify menu content
-- [ ] Design menu layout
+- [x] Identify menu content
+- [x] Design menu layout
 
 ### [Search Box] (https://github.com/WSU-4110/Swap-Book/issues/12)
-- [ ] Design search box
-- [ ] Identify text placeholder
-- [ ] Research and identify storage for textbook database
+- [x] Design search box
+- [x] Identify text placeholder
+- [x] Research and identify storage for textbook database
 - [ ] Create search submission button
 
 ### [Contact Support] (https://github.com/WSU-4110/Swap-Book/issues/15)
-- [ ] Create contact form
-- [ ] Define and create drop-down support menu
-- [ ] Create form submission button
+- [x] Create contact form
+- [x] Define and create drop-down support menu
+- [x] Create form submission button
