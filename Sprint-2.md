@@ -1,5 +1,3 @@
-# Sprint 2
-
 “Well done is better than well said.” – Benjamin Franklin
 
 **Goal:** Focus on site functionality from the user perspective. Aesthetics, ease of use, functioning UI features are top priority. Spend the bulk of our time and attention in this sprint to create something shippable, even if not complete. 
